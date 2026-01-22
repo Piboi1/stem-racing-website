@@ -1,0 +1,44 @@
+[
+  {
+    "id": "aadit_mohan",
+    "name": "Aadit Mohan",
+    "role": "Resource Manager",
+    "bio": "I manage materials, budget, and logistics, working with the team to make sure resources are used efficiently and everything we need is ready on time.",
+    "image": "/team/aadit_mohan.png"
+  },
+  {
+    "id": "adarsh_senthurkumaran",
+    "name": "Adarsh Senthurkumaran",
+    "role": "Graphic Designer",
+    "bio": "I work with marketing and engineering to shape how the team looks and presents itself. I work on branding and digital visuals and make sure our team has a strong and professional identity.",
+    "image": "/team/adarsh_senthurkumaran.png"
+  },
+  {
+    "id": "anirud_senthil",
+    "name": "Anirud Senthil",
+    "role": "Team Manager",
+    "bio": "I keep the team organized and moving forward by coordinating everyone's work, setting timelines, and making sure our goals stay aligned from design to race day. I work closely with every role to make sure ideas turn into results.",
+    "image": "/team/anirud_senthil.png"
+  },
+  {
+    "id": "pranav_rajeev",
+    "name": "Pranav Rajeev",
+    "role": "Manufacturing Engineer",
+    "bio": "I work closely with the design engineer to turn ideas into physical parts. From CAD models to finished cars, I focus on precision and consistency to make sure the car performs as intended.",
+    "image": "/team/pranav_rajeev.png"
+  },
+  {
+    "id": "pranav_rengaraj",
+    "name": "Pranav Rengaraj",
+    "role": "Manufacturing Engineer",
+    "bio": "I work with the manufacturing engineer to design and refine the car, focusing on performance, efficiency, and reliability. I'm involved in testing and iteration to make sure our designs work as intended on race day.",
+    "image": "/team/pranav_rengaraj.png"
+  },
+  {
+    "id": "saumit_rampalli",
+    "name": "Saumit Rampalli",
+    "role": "Marketing",
+    "bio": "I focus on outreach, promotion, and sponsor communication. I work with the team to share our progress, build partnerships, and represent the team in a clear and engaging way.",
+    "image": "/team/saumit_rampalli.png"
+  }
+]

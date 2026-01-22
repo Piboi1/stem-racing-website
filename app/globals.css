@@ -8,8 +8,12 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-racing-black: #000000;
+  --color-racing-lime: #c1ff72;
+  --color-racing-gray: #171717;
+  --font-sans: var(--font-space-grotesk);
+  --font-heading: var(--font-chakra-petch);
+  --font-body: var(--font-space-grotesk);
 }
 
 @media (prefers-color-scheme: dark) {
